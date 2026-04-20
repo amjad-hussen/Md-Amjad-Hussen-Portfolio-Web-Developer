@@ -53,9 +53,9 @@ export default function TechStack() {
         variants={titleVariants}
         initial="hidden"
         animate={isInView ? "visible" : "hidden"}
-        className="text-center mb-20 space-y-3"
+        className="text-center mb-16 md:mb-20 space-y-3"
       >
-        <h2 className="text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight">Technologies</h2>
+        <h2 className="text-4xl sm:text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight">Technologies</h2>
         <div className="flex items-center justify-center gap-4">
           <motion.div
             initial={{ width: 0 }}
@@ -101,10 +101,10 @@ export default function TechStack() {
                     boxShadow: "0 0 50px rgba(105, 218, 255, 0.4)",
                     borderColor: "var(--color-primary)"
                   }}
-                  className="w-28 h-28 md:w-32 md:h-32 rounded-full bg-surface-container-high border-2 border-primary/40 flex items-center justify-center transition-all duration-500 core-tech-glow relative"
+                  className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full bg-surface-container-high border-2 border-primary/40 flex items-center justify-center transition-all duration-500 core-tech-glow relative"
                 >
                   <div className="absolute inset-0 rounded-full bg-primary/5 group-hover:bg-primary/10 transition-colors"></div>
-                  <span className="text-5xl md:text-6xl text-primary z-10 group-hover:scale-110 transition-transform">{tech.icon}</span>
+                  <span className="text-4xl sm:text-5xl md:text-6xl text-primary z-10 group-hover:scale-110 transition-transform">{tech.icon}</span>
                 </motion.div>
                 <span className="text-sm font-headline font-bold text-on-surface uppercase tracking-widest group-hover:text-primary transition-colors">{tech.name}</span>
               </motion.div>

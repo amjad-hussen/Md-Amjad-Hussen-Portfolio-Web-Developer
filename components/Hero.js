@@ -79,9 +79,9 @@ export default function Hero() {
             variants={imageVariants}
             initial="hidden"
             animate="visible"
-            className="lg:col-span-12 xl:col-span-5 relative flex justify-center lg:justify-start"
+            className="lg:col-span-12 xl:col-span-5 relative flex justify-center xl:justify-start"
           >
-            <div ref={imageRef} className="relative w-72 h-72 md:w-[450px] md:h-[450px]">
+            <div ref={imageRef} className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[400px] lg:h-[400px] xl:w-[450px] xl:h-[450px]">
               <div className="absolute inset-0 bg-primary/20 rounded-full blur-[80px]"></div>
               <div className="absolute inset-0 border-2 border-white/20 rounded-full scale-105"></div>
               <div className="absolute inset-0 border-2 border-primary/40 rounded-[40%_60%_70%_30%_/_40%_50%_60%_50%] animate-pulse"></div>
@@ -103,10 +103,10 @@ export default function Hero() {
           >
             <div className="space-y-4">
               <motion.span variants={itemVariants} className="font-headline text-primary font-bold tracking-widest uppercase text-sm block">Hello, I'm</motion.span>
-              <motion.h1 variants={itemVariants} className="font-headline text-4xl md:text-7xl font-extrabold text-on-surface tracking-tighter">
-                MD  <span className="text-primary-dim"> AMJAD </span>  <br></br> HUSSEN
+              <motion.h1 variants={itemVariants} className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-on-surface tracking-tighter leading-tight md:leading-none">
+                MD <span className="text-primary-dim">AMJAD</span> <br className="hidden sm:block" /> HUSSEN
               </motion.h1>
-              <motion.h2 variants={itemVariants} className="font-headline text-3xl md:text-4xl font-bold text-primary-dim">
+              <motion.h2 variants={itemVariants} className="font-headline text-2xl sm:text-3xl md:text-4xl font-bold text-primary-dim">
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-tertiary">Frontend Developer</span>
               </motion.h2>
 

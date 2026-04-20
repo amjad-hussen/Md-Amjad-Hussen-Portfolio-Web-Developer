@@ -38,8 +38,8 @@ export default function Footer() {
       animate={isInView ? "visible" : "hidden"}
       className="mt-20 py-20 border-t border-outline-variant/10 bg-surface-container-low relative overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto px-8 relative z-10">
-        <div className="grid md:grid-cols-3 gap-16 md:gap-8 mb-16">
+      <div className="max-w-7xl mx-auto px-6 md:px-8 relative z-10">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-8 mb-16">
 
           <motion.div variants={itemVariants} className="space-y-6">
 
@@ -128,8 +128,8 @@ export default function Footer() {
           className="pt-8 border-t border-outline-variant/10 relative flex flex-col items-center gap-6"
         >
           {/* TEXT CENTER */}
-          <p className="text-xs text-center text-on-surface-variant/70 font-label tracking-widest uppercase">
-            ©{new Date().getFullYear()} MD AMJAD HUSSEN. All rights reserved. Built with Next.js & Tailwind CSS.
+          <p className="text-[10px] md:text-xs text-center text-on-surface-variant/70 font-label tracking-widest uppercase leading-loose">
+            ©{new Date().getFullYear()} MD AMJAD HUSSEN. All rights reserved. <br className="md:hidden" /> Built with Next.js & Tailwind CSS.
           </p>
 
           {/* BUTTON RIGHT */}

@@ -50,10 +50,10 @@ export default function Skills() {
   const SkillCard = ({ title, skills, delay = 0 }) => (
     <motion.div
       variants={containerVariants}
-      className="glass-card rounded-[2rem] p-10 flex flex-col items-center gap-10 hover:border-primary/40 transition-colors group"
+      className="glass-card rounded-[2rem] p-6 md:p-10 flex flex-col items-center gap-8 md:gap-10 hover:border-primary/40 transition-colors group"
     >
       <motion.h3 variants={skillItemVariants} className="text-xl font-headline font-bold text-on-surface group-hover:text-primary transition-colors">{title}</motion.h3>
-      <div className="grid grid-cols-2 gap-x-12 gap-y-8 w-full">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 sm:gap-x-12 sm:gap-y-8 w-full">
         {skills.map((skill, i) => (
           <motion.div
             key={skill.name}

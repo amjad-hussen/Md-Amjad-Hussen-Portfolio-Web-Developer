@@ -95,7 +95,7 @@ export default function Qualification() {
         transition={{ duration: 0.8 }}
         className="text-center mb-24 space-y-3"
       >
-        <h2 className="text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight">Qualification</h2>
+        <h2 className="text-4xl sm:text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight">Qualification</h2>
         <div className="flex items-center justify-center gap-4">
           <div className="h-px w-8 bg-primary/30"></div>
           <p className="text-primary font-headline tracking-[0.3em] uppercase text-sm font-bold">My personal journey</p>
@@ -103,7 +103,7 @@ export default function Qualification() {
         </div>
       </motion.div>
 
-      <div className="grid md:grid-cols-2 gap-20">
+      <div className="grid md:grid-cols-2 gap-12 md:gap-20">
         <TimelineSection title="Education" icon="school" items={educationItems} />
         <TimelineSection title="Experience" icon="work" items={experienceItems} />
       </div>

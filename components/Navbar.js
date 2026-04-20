@@ -17,7 +17,7 @@ export default function Navbar() {
 
   return (
     // Changed to absolute so it scrolls away with the page
-    <div className="absolute top-0 w-full z-[100] px-4 md:px-8 py-10 flex justify-center items-center">
+    <div className="absolute top-0 w-full z-[100] px-4 md:px-8 py-6 md:py-10 flex justify-center items-center">
       <div className="max-w-7xl w-full flex justify-between items-center bg-transparent">
 
         {/* Modern Logo Styling */}
@@ -25,21 +25,21 @@ export default function Navbar() {
           initial={{ x: -50, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="flex items-center gap-3 group cursor-pointer"
+          className="flex items-center gap-2 md:gap-3 group cursor-pointer"
         >
-          <div className="relative w-12 h-12 flex items-center justify-center">
+          <div className="relative w-10 h-10 md:w-12 md:h-12 flex items-center justify-center">
             <motion.div
               animate={{ rotate: 360 }}
               transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
               className="absolute inset-0 border-2 border-dashed border-primary/30 rounded-xl"
             />
-            <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center border border-primary/20 text-primary font-black text-xl group-hover:bg-primary group-hover:text-on-primary transition-all duration-500">
+            <div className="w-8 h-8 md:w-10 md:h-10 rounded-lg bg-primary/10 flex items-center justify-center border border-primary/20 text-primary font-black text-xl group-hover:bg-primary group-hover:text-on-primary transition-all duration-500">
               A
             </div>
           </div>
           <div className="flex flex-col">
-            <span className="text-xl font-black tracking-widest text-on-surface group-hover:text-primary transition-colors">AMJAD</span>
-            <span className="text-[10px] font-bold tracking-[0.4em] text-primary/60 -mt-1">HUSSEN</span>
+            <span className="text-lg md:text-xl font-black tracking-widest text-on-surface group-hover:text-primary transition-colors">AMJAD</span>
+            <span className="text-[8px] md:text-[10px] font-bold tracking-[0.4em] text-primary/60 -mt-1">HUSSEN</span>
           </div>
         </motion.div>
 

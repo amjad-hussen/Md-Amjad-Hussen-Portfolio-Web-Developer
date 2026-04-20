@@ -13,22 +13,28 @@ export default function Projects() {
 
   const projects = [
     {
-      title: 'GameHub: The Ultimate Livestreaming Platform',
-      description: 'This Twitch clone built with Next.js, Prisma, and TypeScript offers RTMP/WHIP streaming, real-time chat, and streamer dashboard.',
-      image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBilrn9wGOtElJRUwMw68M1LVUF5eHcajHeRgytGmou4OLnDPza_NJs-FWD-pFD0UsGCI1vPIP8BeveZ27XM0uJqwjXs_WeWQ-kX-ppwqFNeyYeLE_GeglGqObIVLY9A6cmof-y2w4xwkSjDdngtrU1MFZPS0rX27tsHK3h6XJsFtJUEkIfouZFPq4tHxerwDsfPpRxfliwxSNXkCuC8o9uR8XkYPVSA_38VbFNg9JByPnSxv0dqX7KOITeBnSfrFwjdRRgg0lHVSQ',
-      tags: ['TypeScript', 'Next.js', 'Prisma', 'PostgreSQL']
+      title: 'GreenNest – Indoor Plant Care & Store',
+      description: 'GreenNest is a modern and responsive indoor plant care and store web application where users can explore a variety of indoor plants, view detailed information, and book consultations with plant care experts.',
+      image: '/project-img1.png',
+      github: 'https://github.com/amjad-hussen/Green-Earth/tree/main',
+      liveURL: 'https://greennestplantcare.netlify.app/',
+      tags: ['React', 'Firebase Auth', 'Tailwind CSS', 'Framer Motion', 'Protected Routes', 'SPA']
     },
     {
-      title: 'Google Docs 2.0: Real-Time Collaboration',
-      description: 'A full-stack app built with Next.js 15 and Shadcn UI, offering real-time editing, collaboration, and mentions.',
-      image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDDDos2uanXT8ap7Z7sIqLarpvGuhv8M_boOyuqNGJyFZXXc4UNaKklgtAiumo2DSE6b0NqsvQnEDEGkF1rBzqINfW7HSHDxT7GKkG0harD-9en59HumSlURUm7Rim5xyzrrH2CmG3oSPaAJNN4Dv_Ct3jIbAYjIWCuM2NIDN2HXwiqBALRlN_Vbea3MuThuIQkK0y-rMQ9AQM2cp4YwkQyHrjZZRfKZv5fZIACo822c_xkyb2gDHPOz_pKr90Td8PnUD7Hcdzii7s',
-      tags: ['React', 'Convex', 'Clerk', 'Tailwind']
+      title: 'HomeHero – Local Household Service Finder',
+      description: 'HomeHero is a responsive web app connecting users with trusted local service providers, enabling easy browsing, booking, and secure service management with full CRUD functionality.',
+      image: '/project-img2.png',
+      github: 'https://github.com/amjad-hussen/Home-Hero',
+      liveURL: 'https://github.com/amjad-hussen/HomeHero-client',
+      tags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Firebase Auth', 'JWT', 'CRUD Operations']
     },
     {
-      title: 'Google Drive Clone: File Sharing Hub',
-      description: 'Modern file storage platform with secure uploads, role-based permissions, and seamless syncing across all devices.',
-      image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC_ryT9wyw0-oAtqxpCrzr5BTO_n8EuOuhkpFMmjJZldaZ23tB7MD5DI64rQw4R5yUG8WI71_HZFc9_ch6AVdtKIpRtpDGROETn9WETT2yzVi5TDnaesyw_VFFo-kBousLesktnMzsQTgwFYePaRjY9xo3DLLAFU8J6euwWSprL0nPMLbPLgxYVQq211rRG2vrad5Ys4UMlp1PVIM-e0Glcb3bihVICfvkFEP-dgh-9K1CLNzEZBOI7MzeiqT5MEuxWXNnAKCsKT6E',
-      tags: ['Node.js', 'AWS S3', 'MongoDB', 'Docker']
+      title: 'Digital Life Lessons – Personal Growth & Insight Sharing Platform',
+      description: 'A full-stack platform for creating, sharing, and exploring life lessons with authentication, premium access, and interactive features.',
+      image: '/project-img3.png',
+      github: 'https://github.com/amjad-hussen/Digital-Life-Lesson-Client',
+      liveURL: 'https://digital-life-lesson-1839e.web.app/',
+      tags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Firebase Auth', 'Stripe', 'JWT']
     }
   ];
 
@@ -59,7 +65,7 @@ export default function Projects() {
         transition={{ duration: 0.8 }}
         className="text-center mb-20 space-y-3"
       >
-        <h2 className="text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight">Projects</h2>
+        <h2 className="text-4xl sm:text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight">Projects</h2>
         <div className="flex items-center justify-center gap-4">
           <motion.div
             initial={{ width: 0 }}
@@ -138,9 +144,9 @@ function ProjectCard({ project }) {
         <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-60"></div>
         <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
       </div>
-      <div className="p-8 flex flex-col flex-grow gap-4">
-        <h3 className="text-xl font-headline font-bold text-on-surface group-hover:text-primary transition-colors">{project.title}</h3>
-        <p className="text-sm text-on-surface-variant leading-relaxed">{project.description}</p>
+      <div className="p-6 md:p-8 flex flex-col flex-grow gap-4">
+        <h3 className="text-lg md:text-xl font-headline font-bold text-on-surface group-hover:text-primary transition-colors">{project.title}</h3>
+        <p className="text-xs md:text-sm text-on-surface-variant leading-relaxed">{project.description}</p>
         <div className="flex flex-wrap gap-2 mt-auto">
           {project.tags.map(tag => (
             <span key={tag} className="px-3 py-1 bg-surface-container-high rounded-full text-[10px] font-bold text-primary border border-primary/20">{tag}</span>
@@ -150,16 +156,20 @@ function ProjectCard({ project }) {
           <motion.a
             whileHover={{ x: 5 }}
             className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-on-surface-variant hover:text-white transition-colors"
-            href="#"
+            href={project.github}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <span className="material-symbols-outlined text-sm">terminal</span> GitHub
           </motion.a>
           <motion.a
             whileHover={{ x: 5 }}
             className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-primary hover:text-primary-fixed transition-colors"
-            href="#"
+            href={project.liveURL}
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            <span className="material-symbols-outlined text-sm">open_in_new</span> Live Demo
+            <span className="material-symbols-outlined text-sm">open_in_new</span> Open Website
           </motion.a>
         </div>
       </div>

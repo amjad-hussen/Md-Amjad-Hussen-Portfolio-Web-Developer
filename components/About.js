@@ -67,7 +67,7 @@ export default function About() {
         className="absolute top-0 right-0 w-96 h-96 bg-primary/5 blur-[100px] rounded-full -mr-48 -mt-48"
       ></motion.div>
 
-      <div className="grid lg:grid-cols-2 gap-16 relative z-10">
+      <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 relative z-10">
         <div className="flex flex-col gap-12 relative">
           {/* Vertical Line - Using Primary Color */}
           <motion.div
@@ -120,7 +120,7 @@ export default function About() {
 
         <div className="flex flex-col gap-10">
           <motion.div variants={itemVariants} className="space-y-6">
-            <h2 className="text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight"> 
+            <h2 className="text-4xl sm:text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight"> 
               <span className="text-primary/70">About</span> me
             </h2>
             <p className="text-on-surface-variant text-lg md:text-xl leading-relaxed max-w-2xl font-body">
@@ -130,7 +130,7 @@ export default function About() {
 
           <motion.div
             variants={itemVariants}
-            className="grid grid-cols-1 sm:grid-cols-3 gap-8 pt-6 border-t border-outline-variant/10"
+            className="grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 pt-6 border-t border-outline-variant/10"
           >
             {[
               { value: '3', label: 'Completed\nProjects', suffix: '+' },
