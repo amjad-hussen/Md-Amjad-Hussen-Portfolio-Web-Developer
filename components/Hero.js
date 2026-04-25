@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import gsap from "gsap";
 import { Typewriter } from "react-simple-typewriter";
 
+
 export default function Hero() {
   const containerRef = useRef(null);
   const imageRef = useRef(null);
@@ -118,12 +119,12 @@ export default function Hero() {
 
 
             <motion.div variants={itemVariants} className="flex flex-wrap gap-6">
-              <a href="https://www.linkedin.com/in/mdamjadhussen/" target="_blank"> <motion.button
+              <a href="https://drive.google.com/file/d/1Z0zo6NRCMYz1e-fKAZ9MM4fuYYoUMSUR/view?usp=sharing" target="_blank"> <motion.button
                 whileHover={{ scale: 1.05, boxShadow: "0 0 40px rgba(105,218,255,0.4)" }}
                 whileTap={{ scale: 0.95 }}
                 className="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-4 rounded-full font-headline font-bold text-sm uppercase tracking-widest shadow-[0_0_30px_rgba(105,218,255,0.2)] transition-all"
               >
-                Hire Me
+               View Resume
               </motion.button> </a>
 
               <a href="#contact"> <motion.button
